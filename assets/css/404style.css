@@ -1,0 +1,70 @@
+﻿/* صفحه 404 */
+.error-404 {
+  background-color: #fff;
+  padding: 80px 20px;
+  text-align: center;
+}
+
+.error-404 h1 {
+  font-size: 100px;
+  color: #0077cc;
+  margin-bottom: 20px;
+}
+
+.error-404 h2 {
+  font-size: 24px;
+  color: #333;
+  margin-bottom: 15px;
+}
+
+.error-404 p {
+  font-size: 16px;
+  color: #666;
+  margin-bottom: 30px;
+  max-width: 600px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.actions {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.actions .btn {
+  padding: 12px 24px;
+  background-color: #0077cc;
+  color: #fff;
+  border-radius: 8px;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.actions .btn:hover {
+  background-color: #005fa3;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+.actions .btn.secondary {
+  background-color: #eee;
+  color: #333;
+}
+
+.actions .btn.secondary:hover {
+  background-color: #ddd;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+/* ریسپانسیو */
+@media (max-width: 768px) {
+  .error-404 h1 {
+    font-size: 70px;
+  }
+
+  .actions {
+    flex-direction: column;
+    gap: 15px;
+  }
+}

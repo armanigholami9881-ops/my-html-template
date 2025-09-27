@@ -1,0 +1,176 @@
+﻿/* معرفی طراحی سایت شرکتی */
+.corporate-intro {
+  background-color: #f9f9ff;
+  padding: 60px 20px;
+  text-align: center;
+  border-radius: 12px;
+}
+
+.corporate-intro h2 {
+  font-size: 28px;
+  color: #005fa3;
+  margin-bottom: 20px;
+}
+
+.corporate-intro p {
+  font-size: 17px;
+  color: #444;
+  line-height: 1.8;
+  max-width: 800px;
+  margin: 0 auto 30px;
+}
+
+.corporate-intro img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+/* ویژگی‌ها */
+.features {
+  background-color: #eef6ff;
+  padding: 50px 20px;
+  border-radius: 12px;
+  margin-top: 40px;
+}
+
+.features h3 {
+  text-align: center;
+  font-size: 24px;
+  color: #0077cc;
+  margin-bottom: 30px;
+}
+
+.features ul {
+  max-width: 700px;
+  margin: auto;
+  list-style: none;
+  padding: 0;
+}
+
+.features ul li {
+  background-color: #fff;
+  margin-bottom: 15px;
+  padding: 12px 20px;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+  font-size: 16px;
+  color: #333;
+  transition: all 0.3s ease;
+}
+
+.features ul li:hover {
+  background-color: #e0f0ff;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+/* قیمت‌گذاری */
+.pricing {
+  background-color: #fff;
+  padding: 60px 20px;
+  margin-top: 40px;
+}
+
+.pricing h3 {
+  text-align: center;
+  font-size: 24px;
+  color: #005fa3;
+  margin-bottom: 40px;
+}
+
+.pricing-boxes {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 30px;
+  justify-content: center;
+}
+
+.pricing-boxes .box {
+  flex: 1 1 280px;
+  background-color: #f7faff;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+  text-align: center;
+  transition: all 0.3s ease;
+}
+
+.pricing-boxes .box:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 16px rgba(0,0,0,0.1);
+}
+
+.pricing-boxes h4 {
+  font-size: 20px;
+  color: #0077cc;
+  margin-bottom: 10px;
+}
+
+.pricing-boxes p {
+  font-size: 15px;
+  color: #555;
+  margin-bottom: 10px;
+}
+
+.price {
+  font-size: 18px;
+  color: #005fa3;
+  font-weight: bold;
+}
+
+/* دعوت به اقدام */
+.cta {
+  background-color: #0077cc;
+  color: #fff;
+  padding: 50px 20px;
+  text-align: center;
+  border-radius: 12px;
+  margin-top: 40px;
+}
+
+.cta h3 {
+  font-size: 24px;
+  margin-bottom: 15px;
+}
+
+.cta p {
+  font-size: 16px;
+  margin-bottom: 25px;
+}
+
+.cta .btn {
+  display: inline-block;
+  padding: 12px 24px;
+  background-color: #fff;
+  color: #0077cc;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: all 0.3s ease;
+}
+
+.cta .btn:hover {
+  background-color: #005fa3;
+  color: #fff;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+/* ریسپانسیو */
+@media (max-width: 768px) {
+  .pricing-boxes {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .features ul li {
+    font-size: 15px;
+  }
+
+  .corporate-intro h2,
+  .features h3,
+  .pricing h3,
+  .cta h3 {
+    font-size: 22px;
+  }
+}
